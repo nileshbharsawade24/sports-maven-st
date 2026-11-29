@@ -82,8 +82,9 @@ button { font: inherit; color: inherit; }
 .hdr.scrolled { border-color: var(--line); background: rgba(10, 8, 6, .82); }
 .hdr .wrap { display: flex; align-items: center; justify-content: space-between; height: 68px; gap: 16px; }
 .logo { display: flex; align-items: center; gap: 11px; font: 700 1.15rem var(--head); letter-spacing: .01em; color: var(--ivory); text-decoration: none; }
-.logo i { width: 44px; height: 44px; flex: none; display: block; filter: drop-shadow(0 0 12px rgba(205, 178, 122, .35)); }
+.logo i { width: 37px; height: 48px; flex: none; display: block; filter: drop-shadow(0 3px 12px rgba(0, 0, 0, .5)); }
 .logo i img { width: 100%; height: 100%; display: block; }
+.logo span { text-transform: uppercase; letter-spacing: .14em; font-size: 1.02rem; font-weight: 700; background: linear-gradient(180deg, #f6e3a0, #dcb356); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .hdr nav ul { display: flex; gap: 4px; list-style: none; padding: 0; }
 .hdr nav a { display: block; padding: 8px 15px; border-radius: 99px; color: var(--muted); text-decoration: none; font-weight: 500; font-size: .95rem; transition: color .2s, background .2s; }
 .hdr nav a:hover, .hdr nav a.on { color: var(--ivory); background: var(--card-2); }
