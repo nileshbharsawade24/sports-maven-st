@@ -105,7 +105,7 @@
     const ac = PAGE === 'academy' ? S.academies.find(x => x.slug === B.dataset.academy) : null;
     const shellNum = (ac && ac.whatsapp) || C.whatsapp;
     const hi = waLink(shellNum, `Hi ${BRAND}! I have a question.`);
-    const logo = `<a class="logo" href="${url('index.html')}" aria-label="${esc(BRAND)} home"><i><img src="${url('assets/img/logo-mark.svg')}" alt="" width="44" height="44"></i>${esc(BRAND)}</a>`;
+    const logo = `<a class="logo" href="${url('index.html')}" aria-label="${esc(BRAND)} home"><i><img src="${url('assets/img/logo-mark-small.svg')}" alt="" width="37" height="48"></i><span>${esc(BRAND)}</span></a>`;
 
     const h = $('#site-header');
     h.className = 'hdr';
