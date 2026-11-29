@@ -30,7 +30,7 @@
   }
   function gate() {
     root.innerHTML = `<div class="dk-lock"><form class="dk-lockbox" id="dk-lock" autocomplete="off">
-      <img src="assets/img/logo-mark-small.svg" alt="" width="64" height="83">
+      <img src="../../assets/img/logo-mark-small.svg" alt="" width="64" height="83">
       <h1>Sports Maven <em>desk</em></h1>
       <p class="tn-muted">Private. Enter the passcode to continue.</p>
       <input type="password" name="pass" placeholder="Passcode" autocomplete="off" autofocus required>
@@ -192,7 +192,7 @@
   const bizLines = m => [...m.biz.lines, [m.biz.phone, m.biz.email].filter(Boolean).join('   '), m.biz.web, m.biz.gstin ? 'GSTIN: ' + m.biz.gstin : ''].filter(Boolean);
   const alignOf = a => (a === 'r' ? 'right' : a === 'c' ? 'center' : 'left');
   const nlbr = s => esc(s).replace(/\n/g, '<br>');
-  const wmImg = m => (m.watermark ? '<img class="sh-wm" src="assets/img/logo-mark.svg" alt="">' : '');
+  const wmImg = m => (m.watermark ? '<img class="sh-wm" src="../../assets/img/logo-mark.svg" alt="">' : '');
   const itemsTable = (m, cls) => `<table class="sh-items ${cls}"><colgroup>${m.cols.map(c => `<col style="width:${(c.w * 100).toFixed(2)}%">`).join('')}</colgroup>
         <thead><tr>${m.cols.map(c => `<th style="text-align:${alignOf(c.align)}">${esc(c.label)}</th>`).join('')}</tr></thead>
         <tbody>${m.rows.length ? m.rows.map(r => `<tr>${r.cells.map((v, i) => m.cols[i].item ? `<td><b>${esc(r.name) || '&nbsp;'}</b>${r.desc ? `<em>${nlbr(r.desc)}</em>` : ''}</td>` : `<td style="text-align:${alignOf(m.cols[i].align)}" ${m.cols[i].key === 'amount' ? 'class="amt"' : ''}>${esc(v)}</td>`).join('')}</tr>`).join('') : `<tr><td colspan="${m.cols.length}" class="none">No items yet</td></tr>`}</tbody></table>`;
@@ -202,7 +202,7 @@
     return `<div class="sh ${printing ? 'sh-print' : ''}">
       ${wmImg(m)}
       <div class="sh-head">
-        <img class="sh-logo" src="assets/img/logo-mark-small.svg" alt="">
+        <img class="sh-logo" src="../../assets/img/logo-mark-small.svg" alt="">
         <div class="sh-biz"><b>${esc(m.biz.name)}</b>${m.biz.tagline ? `<span>${esc(m.biz.tagline)}</span>` : ''}${bizLines(m).map(l => `<span>${esc(l)}</span>`).join('')}</div>
         <div class="sh-ttl"><h2>${esc(m.title)}</h2>${m.meta.filter(r => r[1]).map(([k, v]) => `<p><span>${esc(k)}</span><b>${esc(v)}</b></p>`).join('')}</div>
       </div>
@@ -222,7 +222,7 @@
     return `<div class="sh sh-bill ${printing ? 'sh-print' : ''}">
       ${wmImg(m)}
       <div class="bl-band">
-        <img class="bl-logo" src="assets/img/logo-mark-small.svg" alt="">
+        <img class="bl-logo" src="../../assets/img/logo-mark-small.svg" alt="">
         <div class="bl-biz"><b>${esc(m.biz.name)}</b>${m.biz.tagline ? `<span>${esc(m.biz.tagline)}</span>` : ''}${bizLines(m).map(l => `<span>${esc(l)}</span>`).join('')}</div>
         <div class="bl-title"><h2>${esc(m.title)}</h2><span>No. ${esc(kv[0] ? kv[0][1] : '')}</span></div>
       </div>
@@ -293,7 +293,7 @@
     normDoc(doc);
     const q = doc.type === 'quote';
     root.innerHTML = `<div class="dk">
-      <header class="dk-top"><a class="dk-brand" href="#" onclick="return false"><img src="assets/img/logo-mark-small.svg" alt="" width="30" height="39"><span>Sports Maven <em>desk</em></span></a>
+      <header class="dk-top"><a class="dk-brand" href="#" onclick="return false"><img src="../../assets/img/logo-mark-small.svg" alt="" width="30" height="39"><span>Sports Maven <em>desk</em></span></a>
         <div class="dk-topbtns"><button class="btn btn-ghost btn-sm" data-a="docs">My documents</button><button class="btn btn-ghost btn-sm" data-a="settings">Settings</button><button class="btn btn-ghost btn-sm" data-a="lock">Lock</button></div></header>
       <div class="dk-tabs" role="tablist"><button data-tab="edit" class="on">Edit</button><button data-tab="view">Preview</button></div>
       <div class="dk-main" data-show="edit">

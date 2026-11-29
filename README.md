@@ -191,7 +191,7 @@ A tournament can have as many stages as you like. The players who go through fro
 
 ## Private billing desk (quotations and bills)
 
-A page for making quotations and bills, with PDF, Word and print. It is **not linked anywhere on the website** and search engines are told to ignore it. It is the file `desk-....html` in the main folder (the owner has its exact name), and it asks for a passcode.
+A page for making quotations and bills, with PDF, Word and print. It is **not linked anywhere on the website** and search engines are told to ignore it. It is the file `desk/billbook/index.html`, so the address is `your-site/desk/billbook/`, and it asks for a passcode. Its pictures, styles and scripts are loaded with `../../assets/...` because the page sits two folders down, so keep those paths if you ever move it again.
 
 * **Open it** by typing its address (or, before you publish, by double-clicking the file), then the passcode. **Lock** (top right) locks it again. Closing the tab also locks it.
 * **Change the passcode:** `node tools/set-desk-passcode.js "your new passcode"` (at least 8 characters, longer is safer). Only a scrambled hash is stored in `assets/js/desk-config.js`, never the passcode, so a forgotten passcode cannot be read back: just set a new one. Then publish again.
